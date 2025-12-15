@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnPoint | Professional Free Education</title>
+  <link rel="shortcut icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z' fill='%236b46c1'/%3E%3C/svg%3E" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#6b46c1',
+            secondary: '#a294f9',
+            lightbg: '#f5efff',
+            hoverbg: '#e5d9f2',
+            darktext: '#333',
+            lighttext: '#666'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    
+    .hover-bg {
+      position: absolute;
+      top: 25%;
+      left: 0;
+      width: 80px;
+      height: 50%;
+      background-color: #a294f9;
+      border-radius: 20px;
+      z-index: 1;
+      transition: all 0.3s ease;
+      pointer-events: none;
+      opacity: 0;
+    }
+    
+    .navbar:hover .hover-bg {
+      opacity: 1;
+    }
+    
+    .course-image img {
+      transition: transform 0.5s ease;
+    }
+    
+    .course-card:hover .course-image img {
+      transform: scale(1.05);
+    }
+    
+  
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Header -->
+  <header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center p-4 md:px-8 bg-gradient-to-br from-lightbg to-hoverbg shadow-md shadow-purple-100">
+    <div class="logo flex items-center gap-3">
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z' fill='%236b46c1'/%3E%3C/svg%3E" alt="LearnPoint Logo" class="w-10 h-10 rounded-full border-2 border-primary p-1 bg-white">
+      <h1 class="text-2xl font-bold text-primary font-serif">Learn<span class="text-secondary">Point</span></h1>
+    </div>
+    <div class="menu flex justify-center py-2">
+      <div class="navbar flex justify-center relative">
+        <a href="#home" class="px-5 py-3 mx-1 text-gray-800 font-semibold relative z-10 transition-all duration-300 rounded-full hover:text-primary">Home</a>
+        <a href="#courses" class="px-5 py-3 mx-1 text-gray-800 font-semibold relative z-10 transition-all duration-300 rounded-full hover:text-primary">Courses</a>
+        <a href="#pricing" class="px-5 py-3 mx-1 text-gray-800 font-semibold relative z-10 transition-all duration-300 rounded-full hover:text-primary">Pricing</a>
+        <a href="#resources" class="px-5 py-3 mx-1 text-gray-800 font-semibold relative z-10 transition-all duration-300 rounded-full hover:text-primary">Resources</a>
+        <a href="#contact" class="px-5 py-3 mx-1 text-gray-800 font-semibold relative z-10 transition-all duration-300 rounded-full hover:text-primary">Contact</a>
+      </div>
+    </div>
+    <button class="bg-primary text-white font-bold py-2 px-6 rounded-full transition-all duration-300 shadow-md shadow-purple-300 hover:bg-purple-800 hover:-translate-y-0.5 hover:shadow-lg">Login</button>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="pt-36 pb-16 px-4 md:px-8 flex flex-col md:flex-row justify-between items-center bg-gradient-to-br from-lightbg to-hoverbg">
+    <div class="hero-content max-w-2xl mb-10 md:mb-0 text-center md:text-left">
+      <h1 class="text-4xl md:text-5xl font-extrabold text-primary mb-6 leading-tight">Transform Your Career With Professional Free Education</h1>
+      <p class="text-lg text-gray-600 mb-8 leading-relaxed">Access world-class courses and resources completely free. Learn in-demand skills from industry experts and advance your career without financial barriers.</p>
+      <div class="hero-buttons flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+        <a href="#courses" class="btn-primary bg-primary text-white py-4 px-8 rounded-full font-semibold transition-all duration-300 flex items-center gap-2 shadow-md shadow-purple-300 hover:bg-purple-800 hover:-translate-y-0.5 hover:shadow-lg">
+          <i class="fas fa-graduation-cap"></i> Browse Free Courses
+        </a>
+        <a href="#resources" class="btn-secondary bg-white text-primary border-2 border-primary py-4 px-8 rounded-full font-semibold transition-all duration-300 flex items-center gap-2 hover:bg-lightbg hover:-translate-y-0.5">
+          <i class="fas fa-book"></i> Explore Resources
+        </a>
+      </div>
+    </div>
+    <div class="hero-image flex-1 flex justify-center md:justify-end">
+      <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?q=80&w=1000" alt="Online Learning" class="max-w-full h-auto rounded-xl shadow-2xl shadow-purple-300">
+    </div>
+  </section>
+
+  <!-- Courses Section -->
+  <section id="courses" class="py-20 px-4 md:px-8">
+    <div class="section-title text-center max-w-3xl mx-auto mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Free Professional Courses</h2>
+      <p class="text-gray-600">Access our curated selection of high-quality courses completely free. Start learning today and transform your career.</p>
+    </div>
+    <div id="courses-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto"></div>
+  </section>
+
+  <!-- Trusted Section -->
+  <section class="py-20 px-4 md:px-8 bg-hoverbg">
+    <div class="section-title text-center max-w-3xl mx-auto mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Trusted By Leading Companies</h2>
+      <p class="text-gray-600">We're proud to collaborate with industry leaders who trust our expertise and solutions.</p>
+    </div>
+    <div id="companies-container" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 max-w-7xl mx-auto"></div>
+    <div class="text-center mt-16">
+      <h2 class="text-2xl font-semibold mb-4">Want to join our trusted partners?</h2>
+      <button class="bg-secondary text-white py-3 px-8 rounded-full text-lg font-medium focus:outline-none transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5">
+        Apply Now
+      </button>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="py-20 px-4 md:px-8 bg-lightbg">
+    <div class="section-title text-center max-w-3xl mx-auto mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Flexible Learning Plans</h2>
+      <p class="text-gray-600">Choose the plan that works best for you. All our core educational content is completely free.</p>
+    </div>
+    <div id="pricing-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto"></div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="py-20 px-4 md:px-8 bg-gradient-to-br from-primary to-secondary text-white">
+    <div class="section-title text-center max-w-3xl mx-auto mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">Our Impact in Numbers</h2>
+      <p>Join thousands of learners who have transformed their careers with our free resources</p>
+    </div>
+    <div id="stats-container" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 max-w-7xl mx-auto"></div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="py-20 px-4 md:px-8 bg-lightbg">
+    <div class="section-title text-center max-w-3xl mx-auto mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">What Our Learners Say</h2>
+      <p class="text-gray-600">Hear from professionals who transformed their careers with our free resources</p>
+    </div>
+    <div id="testimonials-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto"></div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 px-4 md:px-8 bg-white">
+    <div class="section-title text-center max-w-3xl mx-auto mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Get In Touch</h2>
+      <p class="text-gray-600">Have questions about our free resources? Our team is here to help</p>
+    </div>
+    <div class="contact-container grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-7xl mx-auto">
+      <div class="contact-info flex flex-col gap-8">
+        <!-- Contact items generated by JS -->
+      </div>
+      <div class="contact-form bg-gray-50 rounded-xl p-8 shadow-lg">
+        <form>
+          <!-- Form elements generated by JS -->
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white pt-16 pb-8 px-4 md:px-8">
+    <div class="footer-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 max-w-7xl mx-auto mb-12">
+      <!-- Footer columns generated by JS -->
+    </div>
+    <div class="copyright text-center pt-8 border-t border-gray-800 text-gray-400 text-sm">
+      <p>&copy; 2023 LearnPoint. All rights reserved.</p>
+    </div>
+  </footer>
+
+ 
+</body>
+<script src="hello.js"></script>
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/11.9.1/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/11.9.1/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyCRy7R4uj2UDsliEl2OYuWD5j0zpHnzE3o",
+    authDomain: "learn-point-88f5a.firebaseapp.com",
+    projectId: "learn-point-88f5a",
+    storageBucket: "learn-point-88f5a.firebasestorage.app",
+    messagingSenderId: "558571984818",
+    appId: "1:558571984818:web:f37330cd5a36a73a26f6ab",
+    measurementId: "G-VD5CZPFP8H"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+</html>
